@@ -1,0 +1,114 @@
+:root {
+  /* Core palette — pulled from the U.N. Education mark */
+  --navy-950: #061a35;
+  --navy-900: #0a2647;
+  --navy-800: #123a68;
+  --navy-700: #1a4f8c;
+  --blue-600: #1f6fc9;
+  --blue-400: #4f9be0;
+  --blue-200: #b9d9f5;
+  --gold-700: #b56a00;
+  --gold-600: #d9820c;
+  --gold-500: #f0a500;
+  --gold-300: #ffce6b;
+  --ink: #0d1b2a;
+  --slate-600: #4a5b73;
+  --slate-300: #cfdae8;
+  --paper: #f7fafd;
+  --white: #ffffff;
+
+  --gradient-navy: linear-gradient(135deg, var(--navy-950) 0%, var(--navy-800) 52%, var(--blue-600) 100%);
+  --gradient-gold: linear-gradient(100deg, var(--gold-700) 0%, var(--gold-500) 50%, var(--gold-300) 100%);
+  --gradient-globe: radial-gradient(circle at 30% 30%, var(--blue-400), var(--navy-800) 70%);
+
+  --font-display: "Sora", "Segoe UI", sans-serif;
+  --font-body: "Manrope", "Segoe UI", sans-serif;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 24px;
+  --shadow-soft: 0 20px 45px -20px rgba(10, 38, 71, 0.35);
+  --shadow-card: 0 12px 28px -14px rgba(10, 38, 71, 0.28);
+  --max-width: 1180px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--paper);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  color: var(--navy-900);
+  margin: 0;
+  line-height: 1.15;
+}
+
+p {
+  margin: 0;
+  color: var(--slate-600);
+  line-height: 1.65;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  font-family: inherit;
+}
+
+::selection {
+  background: var(--gold-300);
+  color: var(--navy-950);
+}
+
+:focus-visible {
+  outline: 3px solid var(--gold-500);
+  outline-offset: 2px;
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section {
+  padding: 88px 0;
+}
+
+@media (max-width: 900px) {
+  .section {
+    padding: 64px 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
