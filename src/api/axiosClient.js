@@ -39,7 +39,7 @@ const refreshAccessToken = async () => {
   if (!refreshPromise) {
     refreshPromise = axios
       .post(
-        `${import.meta.env.VITE_API_BASE_URL || "http://localhost:5000/api"}/auth/refresh`,
+        `${import.meta.env.VITE_API_BASE_URL}/api/auth/refresh`,
         {},
         { withCredentials: true }
       )
